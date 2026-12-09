@@ -1,8 +1,8 @@
 {
-  "versionCode": 151,
-  "versionName": "4.15.52",
-  "releasedAt": "2026-12-08T16:58:43Z",
-  "cacheBust": "151",
+  "versionCode": 152,
+  "versionName": "4.15.53",
+  "releasedAt": "2026-12-09T09:41:11Z",
+  "cacheBust": "152",
   "apkUrlArm64": "https://github.com/pbhosikar/public-apk/raw/main/sevenmentor-crm-sync-prod.apk",
   "apkUrlArmv7": "https://github.com/pbhosikar/public-apk/raw/main/sevenmentor-crm-sync-prod-armv7.apk",
   "apkUrl": "https://github.com/pbhosikar/public-apk/raw/main/sevenmentor-crm-sync-prod.apk"
